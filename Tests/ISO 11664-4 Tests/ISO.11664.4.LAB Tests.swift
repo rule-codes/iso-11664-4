@@ -47,10 +47,18 @@ extension `ISO.11664.4.LAB Tests`.Test.Unit {
     @Test
     func `Lightness throws outside 0 through 100`() throws {
         #expect(try LAB.Lightness(50).value == 50)
+        #expect(try LAB.Lightness(0).value == 0)
+        #expect(try LAB.Lightness(100).value == 100)
         #expect(LAB.Lightness(clamping: 150).value == 100)
         #expect(throws: LAB.Lightness.Error.self) {
             _ = try LAB.Lightness(-10)
         }
+    }
+
+    @Test
+    func `a refused Lightness names its value and the valid range`() {
+        let error = #expect(throws: LAB.Lightness.Error.self) { try LAB.Lightness(-10.5) }
+        #expect(error?.description == "LAB lightness -10.5 is out of valid range 0.0...100.0")
     }
 
     @Test

@@ -1,0 +1,23 @@
+[
+  {
+    "place": "Sources/ISO 11664-4/ISO.11664.4.LAB+Tristimulus.swift ISO.`11664`.`4`.LAB.init comparison",
+    "digest": "bd88f5052dd59d06",
+    "claim": "unnoticeable",
+    "reason": "The change matters only for t equal to epsilon, 216/24389, where the two formulas meet: kappa * t is 8, so (8 + 16) / 116 is 6/29, and the cube root of (6/29)^3 is 6/29. Both give the same Double, 0.20689655172413793, and L* is 8 either way. That is why ISO 11664-4 places the border there.",
+    "writer": 9676
+  },
+  {
+    "place": "Sources/ISO 11664-4/ISO.11664.4.LAB.Lightness.Error.swift append unseen",
+    "digest": "780c0a212167e718-3ffa8e369764cc84",
+    "claim": "safe",
+    "reason": "Double.write(to:) appends the text of its number and takes every Double, infinities and NaN included. It gets number: the refused value of the error, or a bound of validRange, 0 or 100.",
+    "writer": 9676
+  },
+  {
+    "place": "Sources/ISO 11664-4/ISO.11664.4.LCH.swift init unseen",
+    "digest": "077661cbadd0c9c5",
+    "claim": "safe",
+    "reason": "truncatingRemainder(dividingBy:) is an operation of IEEE 754 that takes every value and never traps: an infinite or NaN h gives NaN. The divisor is the literal 360 of this line.",
+    "writer": 9676
+  }
+]
