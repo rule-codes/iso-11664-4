@@ -1,10 +1,12 @@
 # iso-11664-4
 
+An independent implementation of ISO 11664-4. Not affiliated with, endorsed by or certified by ISO.
+
 Use this package when you need CIE 1976 L*a*b* colours as ISO/CIE 11664-4 defines them.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
